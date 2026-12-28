@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "docx": "9.5.1",
-    "highlight.js": "11.10.0",
+    "highlight.js": "11.13.0",
     "papaparse": "5.4.1",
     "plotly.js-cartesian-dist-min": "2.35.2",
     "pptxgenjs": "3.12.0",
